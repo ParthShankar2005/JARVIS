@@ -1,0 +1,7 @@
+adb shell input keyevent 3   #for home screen
+adb shell input keyevent 66  # for Enter
+adb shell input keyevent 62  # for Space
+
+adb shell input text "hi%sparth,%sHow%sare%syou!"
+adb shell input tap 136 2220
+adb shell am start -a android.intent.action.CALL -d tel :+91

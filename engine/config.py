@@ -1,0 +1,2 @@
+ASSISTANT_NAME = "Jarvis"
+LLM_KEY="AIzaSyChGCXcaYnG8yJR8ZpjjsbMHzjfOhg8W3k"
